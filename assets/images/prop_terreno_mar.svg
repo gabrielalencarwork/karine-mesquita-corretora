@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Coastal Sky -->
+    <linearGradient id="coastalSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00B4D8"/>
+      <stop offset="50%" stop-color="#90E0EF"/>
+      <stop offset="100%" stop-color="#CAF0F8"/>
+    </linearGradient>
+    
+    <!-- Ocean Wave -->
+    <linearGradient id="oceanSea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0077B6"/>
+      <stop offset="100%" stop-color="#023E8A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="500" fill="url(#coastalSky)"/>
+
+  <!-- Bright Sun -->
+  <circle cx="680" cy="90" r="50" fill="#FFF59D" opacity="0.9"/>
+  <circle cx="680" cy="90" r="70" fill="#FFF59D" opacity="0.4"/>
+
+  <!-- Ocean Water Horizon -->
+  <rect y="180" width="800" height="100" fill="url(#oceanSea)"/>
+  <path d="M0 200 Q200 190 400 200 T800 200" stroke="#E0F7FA" stroke-width="3" fill="none"/>
+
+  <!-- Beach Sand Dune -->
+  <path d="M0 260 Q400 240 800 260 V300 H0 Z" fill="#EDE0D4"/>
+
+  <!-- Green Lot Grass Ground -->
+  <polygon points="0,290 800,290 800,500 0,500" fill="#40916C"/>
+  <polygon points="0,320 800,320 800,500 0,500" fill="#52B788" opacity="0.6"/>
+
+  <!-- Lot Corner Peg Markers & Boundary String -->
+  <line x1="100" y1="310" x2="100" y2="480" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 8"/>
+  <line x1="700" y1="310" x2="700" y2="480" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 8"/>
+  <line x1="100" y1="440" x2="700" y2="440" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 8"/>
+
+  <!-- Corner Survey Peg Posts -->
+  <rect x="92" y="420" width="16" height="50" fill="#742A2A" rx="2"/>
+  <rect x="692" y="420" width="16" height="50" fill="#742A2A" rx="2"/>
+
+  <!-- Dimensions Tag Badge -->
+  <rect x="300" y="400" width="200" height="44" rx="22" fill="#1B4332" opacity="0.95"/>
+  <text x="330" y="427" font-family="sans-serif" font-weight="bold" font-size="15" fill="#D8F3DC">ÁREA: 360m² (12x30)</text>
+
+  <!-- Badge Overlay -->
+  <rect x="30" y="30" width="220" height="38" rx="19" fill="rgba(0,0,0,0.75)"/>
+  <circle cx="52" cy="49" r="10" fill="#F0A83B"/>
+  <text x="72" y="54" font-family="sans-serif" font-weight="bold" font-size="13" fill="#FFFFFF">DOCUMENTAÇÃO OK</text>
+</svg>
